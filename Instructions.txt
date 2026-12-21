@@ -20,7 +20,7 @@ The entire deck is considered the key. The order is determined by sender and rec
 
 Keystream procedure:
 
-With decks facing up, take one card off the front and place it in the rear. Do this again so that we've done this part exactly twice. 
+With decks facing up, take one card off the front and place it in the rear. Do this two more times so that we've done this part exactly thrice. 
 
 Next, swap the first card and the value of the second card taking note of the value of the first card. Lookup the value of the first card plus 1, if it's the last card in the deck, wrap arpund to the first card and that card you add with the plaintext letter modulo 26. Decryption is simply ciphertext subtracted by the keystream card modulo 26.
 
