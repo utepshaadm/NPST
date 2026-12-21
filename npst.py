@@ -12,6 +12,7 @@ class NPST:
     def ksa(self):
         self.deck.append(self.deck.pop(0))
         self.deck.append(self.deck.pop(0))
+        self.deck.append(self.deck.pop(0))
         p = self.deck[0]
         q = self.deck[1]
         self.deck[0], self.deck[q] = self.deck[q], self.deck[0]
