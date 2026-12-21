@@ -2,7 +2,7 @@ NPST Playing Card Cipher
 
 Estimated strength: 225 bits
 Speed: 40 secs per letter
-Period: 10 million letters
+Period: 20 million letters
 
 Card Values
 
