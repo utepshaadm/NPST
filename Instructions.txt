@@ -1,7 +1,7 @@
-Isis Playing Card Cipher
+NPST Playing Card Cipher
 
 Estimated strength: 225 bits
-Speed: 25 secs per letter
+Speed: 40 secs per letter
 Period: 10 million letters
 
 Card Values
